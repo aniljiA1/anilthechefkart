@@ -16,7 +16,7 @@ Users can browse mockdishes by category (Starter, Main Course, Dessert, Sides), 
 
 ## 🛠️ Tech Stack
 - [React.js](https://react.dev/) (with Vite)
-- [Axios](https://axios-http.com/) for API calls
+
 
 
 ---
@@ -40,15 +40,14 @@ Copy code
 
 ## ⚙️ Setup Instructions
 
-### 1️⃣ Clone the repo
-```bash
-git clone https://github.com/YOUR-USERNAME/party-menu-app.git
-cd party-menu-app/frontend
-2️⃣ Install dependencies
+### 1️⃣ git hub link
 
+  git hub link : https://github.com/aniljiA1/anilthechefkart.git 
+
+2️⃣ Install dependencies
 npm install
+
 3️⃣ Run the app
-run code
 npm start
 App will be available at 👉 http://localhost:3000
 
